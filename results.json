@@ -1,0 +1,132 @@
+[
+  {
+    "id": 1,
+    "studentName": "Ali Khan",
+    "subjects": {
+      "Math": 85,
+      "English": 78,
+      "Science": 92
+    },
+    "totalMarks": 255,
+    "percentage": "85.00",
+    "grade": "A",
+    "status": "Pass"
+  },
+  {
+    "id": 2,
+    "studentName": "Sara Ahmed",
+    "subjects": {
+      "Math": 95,
+      "English": 88,
+      "Science": 90
+    },
+    "totalMarks": 273,
+    "percentage": "91.00",
+    "grade": "A+",
+    "status": "Pass"
+  },
+  {
+    "id": 3,
+    "studentName": "Usman Raza",
+    "subjects": {
+      "Math": 65,
+      "English": 70,
+      "Science": 68
+    },
+    "totalMarks": 203,
+    "percentage": "67.67",
+    "grade": "C",
+    "status": "Pass"
+  },
+  {
+    "id": 4,
+    "studentName": "Ayesha Malik",
+    "subjects": {
+      "Math": 72,
+      "English": 75,
+      "Science": 80
+    },
+    "totalMarks": 227,
+    "percentage": "75.67",
+    "grade": "B",
+    "status": "Pass"
+  },
+  {
+    "id": 5,
+    "studentName": "Hamza Ali",
+    "subjects": {
+      "Math": 55,
+      "English": 60,
+      "Science": 58
+    },
+    "totalMarks": 173,
+    "percentage": "57.67",
+    "grade": "D",
+    "status": "Pass"
+  },
+  {
+    "id": 6,
+    "studentName": "Zainab Noor",
+    "subjects": {
+      "Math": 40,
+      "English": 45,
+      "Science": 50
+    },
+    "totalMarks": 135,
+    "percentage": "45.00",
+    "grade": "F",
+    "status": "Pass"
+  },
+  {
+    "id": 7,
+    "studentName": "Bilal Hussain",
+    "subjects": {
+      "Math": 30,
+      "English": 35,
+      "Science": 25
+    },
+    "totalMarks": 90,
+    "percentage": "30.00",
+    "grade": "F",
+    "status": "Fail"
+  },
+  {
+    "id": 8,
+    "studentName": "Hira Fatima",
+    "subjects": {
+      "Math": 88,
+      "English": 90,
+      "Science": 85
+    },
+    "totalMarks": 263,
+    "percentage": "87.67",
+    "grade": "A",
+    "status": "Pass"
+  },
+  {
+    "id": 9,
+    "studentName": "Saad Mehmood",
+    "subjects": {
+      "Math": 77,
+      "English": 72,
+      "Science": 70
+    },
+    "totalMarks": 219,
+    "percentage": "73.00",
+    "grade": "B",
+    "status": "Pass"
+  },
+  {
+    "id": 10,
+    "studentName": "Noor Ul Ain",
+    "subjects": {
+      "Math": 98,
+      "English": 96,
+      "Science": 94
+    },
+    "totalMarks": 288,
+    "percentage": "96.00",
+    "grade": "A+",
+    "status": "Pass"
+  }
+]
